@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080914"><title>CodeTeam — создай свой проект</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{font-family:Manrope,Inter,system-ui,sans-serif;color:#f3f4ff;background:#050609;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:radial-gradient(circle at 50% 12%,#21184d 0,transparent 36%),#050609}button,input,textarea{font:inherit}button{cursor:pointer}.frame{max-width:1120px;margin:auto;padding:22px 24px 42px}.top{border:1px solid #494078;background:linear-gradient(145deg,#1b1f42f0,#0d1023f5);border-radius:26px;padding:15px 17px 0;box-shadow:0 22px 55px #0005;backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:13px}.logo{width:53px;height:53px;display:grid;place-items:center;border-radius:18px;background:linear-gradient(145deg,#7259ff,#8b4ff2);font-size:25px;font-weight:900}.brand strong{font-size:21px}.brand small{display:block;color:#a9acd2;font-size:12px}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:-48px;flex-wrap:wrap}.pill{border:1px solid #6250a2;background:#090b1c;color:#eeeaff;border-radius:30px;padding:9px 13px;font-size:12px}.nav{display:flex;gap:6px;margin-top:17px;padding:11px 0 10px;border-top:1px solid #7866f028;overflow:auto}.nav button{white-space:nowrap;border:1px solid transparent;border-radius:11px;padding:10px 12px;color:#a9aacb;background:transparent;font-size:12px;font-weight:700}.nav button.active,.nav button:hover{color:white;background:#6550d9;border-color:#9381ff}.main{display:grid;gap:22px;margin-top:16px}.hero{position:relative;overflow:hidden;border:1px solid #896cff8c;border-radius:29px;background:linear-gradient(145deg,#442d9cf2,#1a194af7 68%,#0f1127fa);box-shadow:0 26px 70px #432aad47;padding:32px}.hero:after{content:'';position:absolute;right:-110px;top:-190px;width:430px;height:430px;border:1px solid #b8abff38;border-radius:50%;box-shadow:0 0 0 26px #a08bff14,0 0 0 52px #a08bff0b}.eyebrow,.tag{display:inline-flex;gap:9px;align-items:center;border:1px solid #b6a4ff45;border-radius:20px;padding:8px 12px;color:#d7d0ff;font-size:11px;background:#100d2e66}.dot{width:6px;height:6px;background:#8fe2b0;border-radius:50%}.kicker{color:#c3b9ff;font-weight:800;font-size:13px;margin:27px 0 8px}.hero h1{max-width:760px;font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-.06em;margin:0}.hero h1 span{color:#b6a7ff}.desc{max-width:700px;color:#c0bfdf;line-height:1.7;font-size:14px}.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.primary,.secondary{border-radius:12px;padding:13px 17px;font-size:12px;font-weight:800}.primary{border:0;color:white;background:linear-gradient(120deg,#7657f5,#9851ed);box-shadow:0 9px 25px #7955ee55}.secondary{border:1px solid #a08dff55;color:#e5e0ff;background:#17143c}.section{margin-top:5px}.heading{margin-bottom:15px}.eyebrow2{color:#a99aff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.heading h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.05em;margin:6px 0}.heading p{color:#a4a5c5;font-size:13px;line-height:1.6;margin:0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.tile,.panel,.step,.price{border:1px solid #736cbe3d;border-radius:18px;background:linear-gradient(145deg,#1b1f42d1,#0d1023e8);padding:18px}.tile{min-height:180px;display:flex;flex-direction:column}.tile .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#7055e933;color:#c9bdff;font-size:21px}.tile h3{margin:14px 0 6px;font-size:16px}.tile p{margin:0;color:#a6a8c8;font-size:12px;line-height:1.6}.result{margin-top:auto;padding-top:14px;color:#a9e5c4;font-size:11px}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.benefit{border:1px solid #736cbe30;border-radius:16px;padding:16px;background:#11142bd9}.benefit b{display:block;font-size:13px}.benefit span{display:block;color:#9da0c0;font-size:11px;margin-top:5px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step small{color:#a99aff;font-weight:800}.step h3{font-size:14px;margin:12px 0 5px}.step p{font-size:11px;line-height:1.6;color:#a6a8c8;margin:0}.panel{padding:24px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.course{border:1px solid #736cbe3d;border-radius:16px;padding:17px;background:#101329}.course h3{margin:0 0 6px}.course p{color:#a5a7c7;font-size:12px;line-height:1.6}.course button,.toolbtn{border:1px solid #7866c7;border-radius:10px;background:#292052;color:#eeeaff;padding:9px 12px;font-size:11px}.pricegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.price{padding:15px}.price h3{margin:5px 0}.price strong{font-size:23px}.price p,.price li{font-size:11px;color:#b1b2ce;line-height:1.6}.price ul{padding-left:17px}.featured{border-color:#9b83ff;box-shadow:inset 0 0 0 1px #9883ff40}.editor{width:100%;min-height:180px;background:#080b17;color:#d2caff;border:1px solid #655ea9;border-radius:14px;padding:14px;font:13px/1.6 ui-monospace,monospace}.output{white-space:pre-wrap;min-height:60px;background:#080b17;color:#82dfaa;border:1px solid #58538e;border-radius:12px;padding:14px;font:12px/1.6 ui-monospace,monospace}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.faq{border:1px solid #736cbe3d;border-radius:14px;margin:9px 0;background:#11142b;overflow:hidden}.faq button{width:100%;text-align:left;padding:16px;border:0;background:transparent;color:#eeeaff;font-weight:800}.faq p{padding:0 16px 16px;color:#aeb0cd;font-size:12px;line-height:1.6;margin:0}.contactgrid{display:grid;grid-template-columns:1.35fr .65fr;gap:14px}.form{display:grid;gap:12px}.form label{font-size:11px;color:#b8b7d4;font-weight:800}.form input,.form textarea{display:block;width:100%;margin-top:6px;padding:12px;border-radius:11px;border:1px solid #736ab45c;background:#080b17;color:#f1efff}.contact-card{margin-top:14px;padding:14px;border-radius:14px;border:1px solid #736cbe44;background:#0e1227;display:grid;gap:8px;font-size:12px;color:#c5c7e3}.contact-card a,.messenger-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border:1px solid #8b78e8;border-radius:11px;background:#261d4f;color:#fff;padding:10px 13px;font-size:12px;font-weight:800}.messenger-link:hover,.contact-card a:hover{background:#35286e}.messenger-link.disabled-link{opacity:.58;cursor:not-allowed;border-style:dashed;background:#171530}.messenger-link.disabled-link:hover{background:#171530}.messenger-list{display:grid;gap:8px;margin-top:14px}.hidden{display:none!important}.footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;color:#77799b;font-size:11px;margin-top:25px;padding:5px}.footer-links{display:flex;gap:12px;flex-wrap:wrap}.footer-links a{color:#a9acd2;text-decoration:none}.footer-links a:hover{color:#fff;text-decoration:underline}.status{font-size:12px;color:#a9e5c4;margin-top:8px;line-height:1.5}
+@media(max-width:900px){.grid,.steps{grid-template-columns:repeat(2,1fr)}.pricegrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.frame{padding:13px}.top{padding:13px}.actions{margin-top:14px;justify-content:flex-start}.hero{padding:23px 20px}.hero h1{font-size:38px}.grid,.steps,.cards,.benefits,.contactgrid{grid-template-columns:1fr}.pricegrid{grid-template-columns:1fr}.footer{flex-direction:column;align-items:flex-start;gap:10px}.nav button{padding:9px}.panel{padding:17px}}
+
+body{background:radial-gradient(ellipse at 75% 4%,#39227a 0,transparent 30%),radial-gradient(ellipse at 4% 45%,#102b4c 0,transparent 28%),#070812}
+.frame{max-width:1220px;padding-top:18px}.top{border-color:#4b4775;background:rgba(12,14,34,.88)}
+.logo{background:linear-gradient(145deg,#8b5cff,#4d8cff);box-shadow:0 8px 24px #7955ee66}
+.nav button{transition:all .22s ease}.nav button:hover{transform:translateY(-2px)}
+.hero-new{min-height:570px;padding:48px 46px 26px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:12px;background:radial-gradient(circle at 78% 45%,#5a3bc5 0,transparent 34%),linear-gradient(120deg,#171b42 0%,#171333 48%,#10182d 100%);border-color:#7c6ce6;isolation:isolate}
+.hero-new:before{content:'';position:absolute;inset:0;opacity:.16;background-image:radial-gradient(#d9d3ff 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero-new:after{right:-130px;top:-210px;border-color:#c5b7ff55;box-shadow:0 0 0 32px #a08bff13,0 0 0 64px #a08bff0b,0 0 0 96px #a08bff08}
+.hero-copy,.hero-art{position:relative;z-index:1}.hero-new .eyebrow{background:#0b0d24a8;border-color:#8b7bdf80;font-weight:800;letter-spacing:.04em}.live-dot{width:8px;height:8px;border-radius:50%;background:#76f0b0;box-shadow:0 0 14px #76f0b0}.eyebrow-age{color:#c4b8ff;border-left:1px solid #ffffff35;padding-left:10px}
+.hero-new .kicker{margin:34px 0 12px;color:#a9a0ff;font-size:12px;letter-spacing:.16em}.hero-new h1{font-size:clamp(48px,6.1vw,76px);line-height:.98;letter-spacing:-.075em;font-weight:900}.hero-new h1 span{background:linear-gradient(95deg,#b9a5ff,#7ddcff 75%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-new .desc{font-size:15px;max-width:520px;color:#c5c6e4;line-height:1.75;margin-top:22px}.hero-new .buttons{margin-top:27px}.hero-new .primary,.hero-new .secondary{padding:15px 19px;border-radius:14px;font-size:13px;transition:transform .2s,box-shadow .2s,background .2s}.hero-new .primary:hover,.hero-new .secondary:hover,.toolbtn:hover,.course button:hover{transform:translateY(-3px);filter:brightness(1.13)}.big-cta{display:flex;align-items:center;gap:22px;background:linear-gradient(110deg,#8c5cff,#4b8cff);box-shadow:0 12px 30px #6853e866}.big-cta span{font-size:20px}.hero-new .secondary{background:#11132eaa;border-color:#8175d5;color:#f1eeff}.hero-proof{display:flex;gap:15px;flex-wrap:wrap;margin-top:25px;color:#aeb3d6;font-size:10px;font-weight:700}.hero-proof span{white-space:nowrap}
+.hero-art{min-height:390px;display:flex;align-items:center;justify-content:center}.code-window{width:min(100%,440px);position:relative;z-index:2;border:1px solid #a69aff80;border-radius:19px;background:linear-gradient(145deg,#171a39f5,#090d20f7);box-shadow:0 28px 75px #05040e99,0 0 55px #886aff30;transform:rotate(-3deg);overflow:hidden}.window-top,.window-bottom{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;background:#ffffff08;color:#a8abd0;font-size:10px}.window-top{border-bottom:1px solid #ffffff12}.window-top b{color:#7df0b2;font-size:9px;letter-spacing:.1em}.window-dots{display:flex;gap:5px}.window-dots i{width:7px;height:7px;border-radius:50%;background:#ff6d8b}.window-dots i:nth-child(2){background:#ffc96b}.window-dots i:nth-child(3){background:#70e3ad}.code-lines{padding:23px 20px 20px;font:12px/2.25 ui-monospace,monospace;color:#e5e3ff}.code-lines p{margin:0;white-space:nowrap}.code-lines em{font-style:normal;color:#555b83;margin-right:15px}.code-purple{color:#c29aff}.code-green{color:#9ee7bb}.code-blue{color:#83d9ff}.code-comment{color:#727b9f}.window-bottom{border-top:1px solid #ffffff12;color:#8f96bc}.window-bottom span:last-child{color:#d5c7ff;font-weight:900}.orbit{position:absolute;border:1px solid #a89aff40;border-radius:50%;width:410px;height:410px}.orbit-two{width:330px;height:330px;border-style:dashed;animation:spin 35s linear infinite}.orbit-one{box-shadow:0 0 0 25px #a48aff08,0 0 0 50px #a48aff05}.sticker{position:absolute;z-index:3;display:grid;place-items:center;border:1px solid #ffffff8a;box-shadow:0 12px 28px #08071880;animation:floaty 4s ease-in-out infinite}.sticker-rocket{top:12px;right:9%;width:83px;height:83px;border-radius:25px;background:linear-gradient(145deg,#ffcf75,#ff8a75);font-size:36px;transform:rotate(12deg)}.sticker-rocket small{font-size:8px;font-weight:900;color:#6b3152;margin-top:-17px}.sticker-game{bottom:68px;left:0;width:68px;height:68px;border-radius:22px;background:linear-gradient(145deg,#71e6dc,#4d9eff);font-size:31px;transform:rotate(-13deg);animation-delay:-1s}.sticker-bolt{top:86px;left:2%;width:53px;height:53px;border-radius:18px;background:linear-gradient(145deg,#e7a5ff,#9a75ff);font-size:27px;transform:rotate(-12deg);animation-delay:-2s}.sticker-star{bottom:34px;right:12%;width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,#fff09b,#ffb75e);font-size:30px;color:#8d55a9;transform:rotate(13deg);animation-delay:-.5s}.hero-stats{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);display:flex;gap:20px;padding:11px 18px;border:1px solid #ffffff28;border-radius:14px;background:#0b0d23d9;backdrop-filter:blur(10px);white-space:nowrap}.hero-stats div{display:grid;gap:3px;text-align:center}.hero-stats b{font-size:15px;color:#c3b2ff}.hero-stats span{font-size:8px;color:#9da4c9;letter-spacing:.1em}.hero-bottomline{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin-top:13px;color:#8588ad;font-size:9px;letter-spacing:.16em}.scroll-line{height:1px;flex:1;background:linear-gradient(90deg,#8c7bff66,transparent)}
+.primary,.secondary,.toolbtn,.course button,.pill{transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}.primary:focus-visible,.secondary:focus-visible,.toolbtn:focus-visible,.nav button:focus-visible{outline:2px solid #b9a7ff;outline-offset:3px}.primary:hover,.toolbtn:hover{box-shadow:0 10px 24px #7255ee45}.tile,.benefit,.price,.course{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.tile:hover,.benefit:hover,.price:hover,.course:hover{transform:translateY(-5px);border-color:#9988ff88;box-shadow:0 16px 35px #03040d66}.tile .ico{font-size:25px;box-shadow:inset 0 0 0 1px #ffffff12}.heading h2{font-weight:900}.section{padding-top:8px}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -11px}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:850px){.hero-new{grid-template-columns:1fr;padding:34px 27px 22px}.hero-copy{max-width:680px}.hero-art{min-height:360px}.hero-stats{bottom:-2px}.hero-bottomline{margin-top:22px}}
+@media(max-width:560px){.hero-new{padding:25px 19px 18px;gap:0}.hero-new h1{font-size:48px}.hero-new .kicker{margin-top:27px;font-size:10px}.hero-new .desc{font-size:13px}.hero-new .buttons{display:grid;grid-template-columns:1fr}.hero-new .buttons button{justify-content:center}.hero-proof{gap:9px;font-size:9px}.hero-art{min-height:300px;margin-top:15px}.code-window{width:92%;transform:rotate(-2deg)}.code-lines{padding:16px 12px;font-size:10px}.code-lines em{margin-right:7px}.orbit{width:300px;height:300px}.orbit-two{width:245px;height:245px}.sticker-rocket{width:65px;height:65px;font-size:29px;right:1%}.sticker-game{width:55px;height:55px;left:-2%;bottom:52px}.sticker-bolt{width:43px;height:43px;left:-1%;top:55px}.sticker-star{width:39px;height:39px;right:5%;bottom:25px}.hero-stats{gap:12px;padding:9px 12px}.hero-stats b{font-size:12px}.hero-stats span{font-size:7px}.eyebrow-age{display:none}}
+
+.source-pricing-panel{padding:25px}
+.source-price-group{margin-top:27px;padding-top:22px;border-top:1px solid #736cbe38}
+.source-group-heading{display:flex;align-items:center;gap:13px;margin-bottom:15px}
+.source-group-icon{width:48px;height:48px;display:grid;place-items:center;flex:0 0 48px;border-radius:15px;background:linear-gradient(145deg,#7259ff44,#a04ff233);border:1px solid #9a84ff55;font-size:23px}
+.source-group-heading h3{margin:0 0 4px;font-size:19px;color:#f4f1ff}
+.source-group-heading p{margin:0;color:#a6a8c8;font-size:12px;line-height:1.55}
+.source-plan-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.source-plan{display:flex;flex-direction:column;min-width:0;padding:16px;border:1px solid #736cbe55;border-radius:17px;background:linear-gradient(145deg,#1b1f42d9,#0d1023f5);transition:transform .2s,border-color .2s,box-shadow .2s}
+.source-plan:hover{transform:translateY(-4px);border-color:#a08bff;box-shadow:0 14px 32px #03040d77}
+.source-plan.featured{border-color:#a28bff;box-shadow:inset 0 0 0 1px #9883ff35,0 8px 26px #6d50d51c}
+.source-plan-badge{align-self:flex-start;padding:5px 8px;border-radius:20px;background:#7055e933;color:#cfc5ff;font-size:9px;font-weight:800}
+.source-plan h4{margin:13px 0 4px;font-size:19px;color:#fff}
+.source-plan-detail{min-height:34px;margin:0;color:#aeb0ce;font-size:11px;line-height:1.5}
+.source-plan-price{margin:14px 0 9px;color:#fff;font-size:27px;font-weight:900;letter-spacing:-.04em}
+.source-plan ul{display:grid;gap:8px;list-style:none;padding:0;margin:0 0 17px}
+.source-plan li{display:flex;gap:7px;color:#b8bad4;font-size:10px;line-height:1.45}
+.source-plan li span{color:#8ee0b0;font-weight:900}
+.source-plan-button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin-top:auto;padding:11px 12px;border:1px solid #8e7ae9;border-radius:11px;background:linear-gradient(120deg,#7055e9,#8951dc);color:white;font-size:11px;font-weight:800}
+.source-price-note{display:flex;gap:13px;align-items:flex-start;margin-top:27px;padding:17px;border:1px solid #6f65b44d;border-radius:16px;background:#11142bd9}
+.source-price-note-icon{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border-radius:10px;background:#5eae7a2c;color:#9be7b4;font-weight:900}
+.source-price-note b{font-size:13px;color:#f2efff}
+.source-price-note p{margin:5px 0 0;color:#aeb0ce;font-size:11px;line-height:1.65}
+@media(max-width:950px){.source-plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.source-pricing-panel{padding:17px}.source-plan-grid{grid-template-columns:1fr}.source-plan-detail{min-height:0}.source-price-group{margin-top:22px;padding-top:18px}}
+</style></head><body><div class="frame"><header class="top"><div class="brand"><div class="logo">⌘</div><div><strong>CodeTeam</strong><small>PDF-уроки · Тренажёр · Куратор · ЮMoney</small></div></div><div class="actions"><button class="pill" id="profile">Артём · <b id="xp">4 XP</b></button><button class="pill" id="theme">☼ Тема</button></div><nav class="nav" id="nav"><button class="active" data-page="home">⌂ Главная</button><button data-page="directions">◇ Направления</button><button data-page="sites">▣ Курс «Сайты»</button><button data-page="pricing">₽ Прайс</button><button data-page="trainer">⌘ Тренажёр</button><button data-page="tools">⚙ Инструменты</button><button data-page="faq">? FAQ</button><button data-page="contacts">✉ Контакты</button></nav></header>
+<main class="main">
+<section class="page" id="home"><div class="hero hero-new"><div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span><span>CODETEAM · DIGITAL LAB</span><span class="eyebrow-age">для школьников 10–15 лет</span></div><p class="kicker">НЕ ПРОСТО УРОКИ. СВОИ ПРОЕКТЫ.</p><h1>Придумай.<br>Напиши код.<br><span>Создай своё.</span></h1><p class="desc">Программирование становится интересным, когда вместо скучной теории ты создаёшь игры, сайты и полезных ботов. Начни с идеи — остальному научим.</p><div class="buttons"><button class="primary big-cta" data-go="directions">🚀 Выбрать свой путь <span>→</span></button><button class="secondary" data-go="trainer">⌘ Попробовать тренажёр</button></div><div class="hero-proof"><span>✦ Практика с первого урока</span><span>✦ Свои проекты в портфолио</span><span>✦ Поддержка куратора</span></div></div><div class="hero-art" aria-label="Иллюстрация программирования"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="sticker sticker-rocket">🚀<small>START!</small></div><div class="sticker sticker-game">🎮</div><div class="sticker sticker-bolt">⚡</div><div class="sticker sticker-star">✦</div><div class="code-window"><div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>my_first_project.js</span><b>● LIVE</b></div><div class="code-lines"><p><em>01</em> <span class="code-purple">const</span> idea = <span class="code-green">"твой проект"</span>;</p><p><em>02</em> <span class="code-purple">function</span> <span class="code-blue">create</span>() {</p><p><em>03</em> &nbsp; <span class="code-purple">return</span> <span class="code-green">"вау!"</span>;</p><p><em>04</em> }</p><p><em>05</em> <span class="code-blue">create</span>(); <span class="code-comment">// поехали ✨</span></p></div><div class="window-bottom"><span>● Всё готово к старту</span><span>+10 XP</span></div></div><div class="hero-stats"><div><b>01</b><span>ИДЕЯ</span></div><div><b>02</b><span>КОД</span></div><div><b>03</b><span>ТВОЙ ПРОЕКТ</span></div></div></div><div class="hero-bottomline"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div></div><section class="section"><div class="heading"><div class="eyebrow2">Чему научится ребёнок</div><h2>Выберите направление</h2><p>Практика, понятные задания и проекты, которые можно показать.</p></div><div class="grid"><article class="tile"><div class="ico">⌘</div><h3>Python</h3><p>Переменные, условия, циклы, списки и функции через реальные мини-проекты.</p><div class="result">✓ Калькулятор, игра и викторина</div></article><article class="tile"><div class="ico">🎮</div><h3>Игры</h3><p>Правила, очки, уровни и логика решений на понятных игровых примерах.</p><div class="result">✓ Угадай число и мини-турниры</div></article><article class="tile"><div class="ico">🤖</div><h3>Telegram-боты</h3><p>Команды, кнопки и сценарии для своего бота с безопасной работой с токеном.</p><div class="result">✓ Первый бот для своего чата</div></article><article class="tile"><div class="ico">◎</div><h3>Сайты</h3><p>HTML, CSS и JavaScript: от каркаса страницы до интерактивного проекта.</p><div class="result">✓ Сайт в своё портфолио</div></article></div></section><div class="benefits"><div class="benefit"><b>◷ В удобном темпе</b><span>Без обязательных созвонов</span></div><div class="benefit"><b>🏆 Видимый прогресс</b><span>XP и оценка за задания</span></div><div class="benefit"><b>✦ Результат в портфолио</b><span>Проекты, которые можно показать</span></div></div><section><div class="heading"><div class="eyebrow2">Понятный маршрут</div><h2>Как проходит обучение</h2><p>Каждый этап заканчивается понятным результатом.</p></div><div class="steps"><article class="step"><small>01</small><h3>Изучаем</h3><p>Короткий PDF-урок с понятным объяснением и примером.</p></article><article class="step"><small>02</small><h3>Практикуемся</h3><p>Решаем задачу в файле или запускаем код в тренажёре.</p></article><article class="step"><small>03</small><h3>Получаем фидбек</h3><p>Куратор проверяет работу и ставит 5, 4 или 3 с подсказкой.</p></article><article class="step"><small>04</small><h3>Собираем проекты</h3><p>Каждый модуль заканчивается результатом для портфолио.</p></article></div></section></section>
+<section class="page hidden" id="directions"><div class="panel"><div class="heading"><div class="eyebrow2">Все направления открыты</div><h2>Направления CodeTeam</h2><p>Собираем знания в проекты, а не в скучные конспекты.</p></div><div class="cards"><article class="course"><h3>⌘ Python</h3><p>Переменные, условия, циклы, списки и функции. Результат: калькулятор, игра и викторина.</p></article><article class="course"><h3>🎮 Игры</h3><p>Правила, очки, уровни и игровая логика. Результат: мини-игры и турниры.</p></article><article class="course"><h3>🤖 Telegram-боты</h3><p>Команды, кнопки и сценарии. Результат: свой бот для чата.</p></article><article class="course"><h3>◎ Сайты</h3><p>HTML, CSS, JavaScript. Результат: собственный сайт в портфолио.</p><button data-go="sites">Открыть курс →</button></article></div></div></section>
+<section class="page hidden" id="sites"><div class="panel"><div class="heading"><div class="eyebrow2">HTML · CSS · JavaScript</div><h2>Курс «Сайты»</h2><p>Открывай уроки, копируй примеры и скачивай файлы. Всё работает прямо в браузере.</p></div><div class="faq"><button class="expand">index.html — Структура страницы и заголовки　＋</button><div class="answer hidden"><pre class="output" id="site-html-view"></pre><button class="toolbtn" data-download="index.html">Скачать index.html</button><button class="toolbtn" data-copy="html">Копировать код</button></div></div><div class="faq"><button class="expand">style.css — Карточки, цвета и адаптив　＋</button><div class="answer hidden"><pre class="output" id="site-css-view"></pre><button class="toolbtn" data-download="style.css">Скачать style.css</button> <button class="toolbtn" data-copy="css">Копировать CSS</button></div></div><div class="faq"><button class="expand">app.js — Счётчик нажатий и интерактив　＋</button><div class="answer hidden"><pre class="output" id="site-js-view"></pre><button class="toolbtn" data-download="app.js">Скачать app.js</button> <button class="toolbtn" data-copy="js">Копировать JS</button></div></div></div></section>
+
+<section class="page hidden" id="pricing">
+  <div class="panel source-pricing-panel">
+    <div class="heading">
+      <div class="eyebrow2">Тарифы CodeTeam</div>
+      <h2>Прайс по направлениям</h2>
+      <p>Выбери направление и подходящий уровень. В каждом направлении есть стартовый вариант, полноценная практика и полный трек с приоритетной проверкой.</p>
+    </div>
+    <section class="source-price-group">
+      <div class="source-group-heading"><span class="source-group-icon">⌘</span><div><h3>Python</h3><p>База программирования, логика, мини-проекты и уверенный старт.</p></div></div>
+      <div class="source-plan-grid">
+        <article class="source-plan"><div class="source-plan-badge">Попробовать</div><h4>Новичок</h4><p class="source-plan-detail">5 первых уроков</p><div class="source-plan-price">1 490 ₽</div><ul><li><span>✓</span>PDF-уроки с нуля</li><li><span>✓</span>Задачи на переменные и условия</li><li><span>✓</span>Проверка куратора</li></ul><button class="source-plan-button" data-plan="Python — Новичок (1 490 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan featured"><div class="source-plan-badge">Главный выбор</div><h4>Ученик</h4><p class="source-plan-detail">10 уроков и практика</p><div class="source-plan-price">2 490 ₽</div><ul><li><span>✓</span>Циклы, списки и функции</li><li><span>✓</span>Мини-проекты и +XP</li><li><span>✓</span>Оценки 5, 4, 3</li></ul><button class="source-plan-button" data-plan="Python — Ученик (2 490 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Продвинутый уровень</div><h4>Профи</h4><p class="source-plan-detail">Полный курс Python</p><div class="source-plan-price">3 990 ₽</div><ul><li><span>✓</span>Калькулятор и викторина</li><li><span>✓</span>Работа с файлами</li><li><span>✓</span>Подробный разбор решений</li></ul><button class="source-plan-button" data-plan="Python — Профи (3 990 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Максимум практики</div><h4>Всё сразу</h4><p class="source-plan-detail">Python + практика</p><div class="source-plan-price">6 990 ₽</div><ul><li><span>✓</span>Все уровни курса</li><li><span>✓</span>Шаблоны и подсказки</li><li><span>✓</span>Приоритетная проверка</li></ul><button class="source-plan-button" data-plan="Python — Всё сразу (6 990 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+      </div>
+    </section>
+    <section class="source-price-group">
+      <div class="source-group-heading"><span class="source-group-icon">🎮</span><div><h3>Игры</h3><p>Создание игр на Python: правила, очки, уровни и логика решений.</p></div></div>
+      <div class="source-plan-grid">
+        <article class="source-plan"><div class="source-plan-badge">Попробовать</div><h4>Новичок</h4><p class="source-plan-detail">Первый игровой проект</p><div class="source-plan-price">1 490 ₽</div><ul><li><span>✓</span>Игра «Угадай число»</li><li><span>✓</span>Переменные и условия</li><li><span>✓</span>Проверка куратора</li></ul><button class="source-plan-button" data-plan="Игры — Новичок (1 490 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan featured"><div class="source-plan-badge">Главный выбор</div><h4>Ученик</h4><p class="source-plan-detail">Игры с подсчётом очков</p><div class="source-plan-price">2 490 ₽</div><ul><li><span>✓</span>Камень, ножницы, бумага</li><li><span>✓</span>Циклы и игровой счёт</li><li><span>✓</span>Оценки 5, 4, 3</li></ul><button class="source-plan-button" data-plan="Игры — Ученик (2 490 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Продвинутый уровень</div><h4>Профи</h4><p class="source-plan-detail">Игровая логика</p><div class="source-plan-price">3 990 ₽</div><ul><li><span>✓</span>Викторина с рекордами</li><li><span>✓</span>Уровни и сценарии</li><li><span>✓</span>Разбор кода куратора</li></ul><button class="source-plan-button" data-plan="Игры — Профи (3 990 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Максимум практики</div><h4>Всё сразу</h4><p class="source-plan-detail">Полный трек по играм</p><div class="source-plan-price">6 990 ₽</div><ul><li><span>✓</span>Все игровые модули</li><li><span>✓</span>Заготовки и подсказки</li><li><span>✓</span>Приоритетная проверка</li></ul><button class="source-plan-button" data-plan="Игры — Всё сразу (6 990 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+      </div>
+    </section>
+    <section class="source-price-group">
+      <div class="source-group-heading"><span class="source-group-icon">🤖</span><div><h3>Telegram-боты</h3><p>Команды, кнопки, сценарии и безопасная работа с токеном бота.</p></div></div>
+      <div class="source-plan-grid">
+        <article class="source-plan"><div class="source-plan-badge">Попробовать</div><h4>Новичок</h4><p class="source-plan-detail">Команды и ответы</p><div class="source-plan-price">1 590 ₽</div><ul><li><span>✓</span>Первый Telegram-бот</li><li><span>✓</span>Команды /start и /help</li><li><span>✓</span>Правила защиты токена</li></ul><button class="source-plan-button" data-plan="Telegram-боты — Новичок (1 590 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan featured"><div class="source-plan-badge">Главный выбор</div><h4>Ученик</h4><p class="source-plan-detail">Кнопки и сценарии</p><div class="source-plan-price">2 590 ₽</div><ul><li><span>✓</span>Кнопки и меню</li><li><span>✓</span>Несколько сценариев</li><li><span>✓</span>Оценки 5, 4, 3</li></ul><button class="source-plan-button" data-plan="Telegram-боты — Ученик (2 590 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Продвинутый уровень</div><h4>Профи</h4><p class="source-plan-detail">Бот для своего чата</p><div class="source-plan-price">4 190 ₽</div><ul><li><span>✓</span>Сохранение данных</li><li><span>✓</span>Расширенные команды</li><li><span>✓</span>Фидбек от куратора</li></ul><button class="source-plan-button" data-plan="Telegram-боты — Профи (4 190 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Максимум практики</div><h4>Всё сразу</h4><p class="source-plan-detail">Полный трек по ботам</p><div class="source-plan-price">7 290 ₽</div><ul><li><span>✓</span>Все уроки и шаблоны</li><li><span>✓</span>Подсказки по запуску</li><li><span>✓</span>Приоритетная проверка</li></ul><button class="source-plan-button" data-plan="Telegram-боты — Всё сразу (7 290 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+      </div>
+    </section>
+    <section class="source-price-group">
+      <div class="source-group-heading"><span class="source-group-icon">◎</span><div><h3>Сайты</h3><p>HTML, CSS и JavaScript — от первой страницы до проекта в портфолио.</p></div></div>
+      <div class="source-plan-grid">
+        <article class="source-plan"><div class="source-plan-badge">Попробовать</div><h4>Новичок</h4><p class="source-plan-detail">HTML и разметка</p><div class="source-plan-price">1 490 ₽</div><ul><li><span>✓</span>Теги и структура</li><li><span>✓</span>Файл index.html</li><li><span>✓</span>Проверка куратора</li></ul><button class="source-plan-button" data-plan="Сайты — Новичок (1 490 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan featured"><div class="source-plan-badge">Главный выбор</div><h4>Ученик</h4><p class="source-plan-detail">CSS и практика</p><div class="source-plan-price">2 490 ₽</div><ul><li><span>✓</span>Стили, сетки и карточки</li><li><span>✓</span>Интерактивные кнопки</li><li><span>✓</span>Оценки 5, 4, 3</li></ul><button class="source-plan-button" data-plan="Сайты — Ученик (2 490 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Продвинутый уровень</div><h4>Профи</h4><p class="source-plan-detail">Интерактивный сайт</p><div class="source-plan-price">3 990 ₽</div><ul><li><span>✓</span>Адаптив и DOM-события</li><li><span>✓</span>Проект в портфолио</li><li><span>✓</span>Разбор от куратора</li></ul><button class="source-plan-button" data-plan="Сайты — Профи (3 990 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+        <article class="source-plan"><div class="source-plan-badge">Максимум практики</div><h4>Всё сразу</h4><p class="source-plan-detail">Полный трек по сайтам</p><div class="source-plan-price">6 990 ₽</div><ul><li><span>✓</span>Все файлы уроков</li><li><span>✓</span>Ответы и шаблоны</li><li><span>✓</span>Приоритетная проверка</li></ul><button class="source-plan-button" data-plan="Сайты — Всё сразу (6 990 ₽)" data-go="contacts">Выбрать тариф <span>→</span></button></article>
+      </div>
+    </section>
+    <div class="source-price-note">
+      <div class="source-price-note-icon">✓</div>
+      <div><b>Что входит в любой тариф</b><p>Личный маршрут обучения, PDF-материалы, практические задания, безопасный тренажёр и обратная связь куратора. Оплата проходит после подтверждения заявки через ЮMoney.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="page hidden" id="trainer"><div class="panel"><div class="heading"><div class="eyebrow2">Практика в браузере</div><h2>Тренажёр кода</h2><p>JavaScript запускается прямо в твоём браузере. Python-образец показывает результат учебного примера.</p></div><div class="tools"><button class="toolbtn" data-sample="js">JS · Очки ученика</button><button class="toolbtn" data-sample="py">Python · Проверка счёта</button></div><textarea class="editor" id="code"></textarea><div class="buttons"><button class="primary" id="run">▶ Запустить и получить +2 XP</button><button class="secondary" id="clear">Очистить консоль</button></div><pre class="output" id="console">Нажмите «Запустить», чтобы проверить код.</pre></div></section>
+<section class="page hidden" id="tools"><div class="panel"><div class="heading"><div class="eyebrow2">DevTools</div><h2>Инструменты для практики</h2><p>Небольшие утилиты, которые пригодятся во время обучения.</p></div><div class="tools"><button class="toolbtn" data-tool="Base64">Base64</button><button class="toolbtn" data-tool="JSON">JSON</button><button class="toolbtn" data-tool="URL">URL</button><button class="toolbtn" data-tool="UUID">UUID</button></div><textarea class="editor" id="toolinput" placeholder="Введите текст…"></textarea><div class="buttons"><button class="primary" id="process">Выполнить</button><button class="secondary" id="copyresult">Копировать результат</button></div><pre class="output" id="tooloutput">Результат появится здесь</pre></div></section>
+<section class="page hidden" id="faq"><div class="panel"><div class="heading"><div class="eyebrow2">Частые вопросы</div><h2>Ответы родителям и ученикам</h2></div><div class="faq"><button class="expand">Нужен ли опыт программирования?　＋</button><p class="answer hidden">Нет. Программа рассчитана на школьников 10–15 лет с нуля: первые уроки объясняют базовые понятия простым языком.</p></div><div class="faq"><button class="expand">Как проходит обучение?　＋</button><p class="answer hidden">Ученик изучает PDF-материалы, выполняет задания в файлах или тренажёре и отправляет результат. Куратор даёт подсказки и выставляет оценку 5, 4 или 3.</p></div><div class="faq"><button class="expand">Будут ли обязательные созвоны?　＋</button><p class="answer hidden">Нет. Ребёнок занимается в удобное время и проходит уроки в своём темпе.</p></div><div class="faq"><button class="expand">Как происходит оплата?　＋</button><p class="answer hidden">Сначала отправляется заявка. После связи и подтверждения направляется ссылка на оплату в ЮMoney.</p></div></div></section>
+
+<section class="page hidden" id="contacts">
+  <div class="contactgrid">
+    <div class="panel">
+      <div class="heading">
+        <div class="eyebrow2">Запись в CodeTeam</div>
+        <h2>Оставить заявку и написать куратору</h2>
+        <p>Заполните форму — заявка автоматически отправится в таблицу CodeTeam. Куратор свяжется с вами по указанному контакту.</p>
+      </div>
+      <form class="form" id="lead">
+        <label>Имя<input id="lead-name" required placeholder="Имя родителя или ученика"></label>
+        <label>Ваш контакт (Telegram, ВК или телефон)<input id="lead-contact" required placeholder="@nickname, ссылка или телефон"></label>
+        <label>Направление и тариф<input id="lead-plan" placeholder="Например: Сайты — Ученик (2 490 ₽)"></label>
+        <label>Комментарий<textarea id="lead-msg" rows="3" placeholder="Возраст ребёнка, интересы или вопрос…"></textarea></label>
+        <div class="buttons" style="margin-top:4px;">
+          <button type="submit" class="primary">Отправить заявку</button>
+          <button type="button" class="secondary" id="copy-lead-manual">Скопировать заявку вручную</button>
+        </div>
+        <div class="status" id="formstatus">Заполните обязательные поля и нажмите «Отправить заявку».</div>
+      </form>
+    </div>
+
+    <aside class="panel">
+      <div class="eyebrow2">Контакты и площадки</div>
+      <h3>Связь с CodeTeam</h3>
+      <p class="desc">Заявки с формы автоматически сохраняются в таблице CodeTeam. Также можно связаться с куратором напрямую. Оплата проходит в ЮMoney после подтверждения заявки.</p>
+
+      <div class="contact-card">
+        <div><b>Telegram куратора:</b> <a href="https://t.me/Davika91" target="_blank" rel="noopener noreferrer">@Davika91</a></div>
+        <div><b>ТГ-канал:</b> пока недоступен</div>
+        <div><b>ВК сообщество:</b> <a href="https://vk.ru/codeteamprogram" target="_blank" rel="noopener noreferrer">vk.ru/codeteamprogram</a></div>
+        <div><b>ВК владельца:</b> <a href="https://vk.ru/id631293342" target="_blank" rel="noopener noreferrer">vk.ru/id631293342</a></div>
+        <div><b>GitHub:</b> <a href="https://github.com/hhhggtgy/CodeTeam" target="_blank" rel="noopener noreferrer">github.com/hhhggtgy/CodeTeam</a></div>
+      </div>
+
+      <div class="messenger-list">
+        <a class="messenger-link" href="https://t.me/Davika91" target="_blank" rel="noopener noreferrer">✈ Написать в Telegram (@Davika91)</a>
+        <span class="messenger-link disabled-link" aria-disabled="true">📢 ТГ-канал — пока недоступен</span>
+        <a class="messenger-link" href="https://vk.ru/codeteamprogram" target="_blank" rel="noopener noreferrer">👥 ВК сообщество CodeTeam</a>
+        <a class="messenger-link" href="https://vk.ru/id631293342" target="_blank" rel="noopener noreferrer">👤 ВК владельца сайта</a>
+        <a class="messenger-link" href="https://github.com/hhhggtgy/CodeTeam" target="_blank" rel="noopener noreferrer">⌘ GitHub CodeTeam</a>
+      </div>
+
+      <p class="desc" style="margin-top:14px;font-size:11px;">
+        1. Нажми «Отправить и скопировать заявку».<br>
+        2. Открой Telegram (@Davika91) или нужную площадку.<br>
+        3. Вставь текст заявки и отправь.
+      </p>
+    </aside>
+  </div>
+</section>
+</main><footer class="footer"><div>⌘ CodeTeam · программирование для школьников 10–15 лет</div><div class="footer-links"><a href="https://t.me/Davika91" target="_blank" rel="noopener noreferrer">Telegram @Davika91</a><a href="https://vk.ru/codeteamprogram" target="_blank" rel="noopener noreferrer">ВК сообщество</a><a href="https://vk.ru/id631293342" target="_blank" rel="noopener noreferrer">ВК владельца</a><a href="https://github.com/hhhggtgy/CodeTeam" target="_blank" rel="noopener noreferrer">GitHub</a></div></footer></div>
+<script>
+(() => {
+  const $ = (sel, root=document) => root.querySelector(sel);
+  const $$ = (sel, root=document) => [...root.querySelectorAll(sel)];
+  const pages = $$('.page');
+  let xp = 4;
+  let selectedTool = 'Base64';
+  let lastResult = '';
+  let lastLeadText = '';
+
+  const snippets = {
+    html: '<!doctype html>\n<html lang="ru">\n<head>\n  <meta charset="UTF-8">\n  <title>Мой сайт — CodeTeam</title>\n</head>\n<body>\n  <h1>Привет, CodeTeam!</h1>\n  <p>Мой первый веб-проект.</p>\n</body>\n</html>',
+    css: '.project-card {\n  max-width: 520px;\n  margin: 24px auto;\n  padding: 20px;\n  border-radius: 18px;\n  background: #171d3c;\n  color: #f3f6ff;\n}',
+    js: 'let clicksCount = 0;\ndocument.querySelector("button")?.addEventListener("click", () => {\n  clicksCount += 1;\n  console.log("Нажатий:", clicksCount);\n});'
+  };
+
+  function hydrateCodeAreas() {
+    if ($('#site-html-view')) $('#site-html-view').textContent = snippets.html;
+    if ($('#site-css-view')) $('#site-css-view').textContent = snippets.css;
+    if ($('#site-js-view')) $('#site-js-view').textContent = snippets.js;
+    if ($('#code')) {
+      $('#code').value = 'const course = "Сайты";\nconst baseXp = 10;\nconst bonusXp = 5;\nconsole.log("Курс:", course, "| Итого XP:", baseXp + bonusXp);';
+    }
+  }
+
+  function go(id, push=true) {
+    const target = document.getElementById(id);
+    if (!target) return;
+    pages.forEach(page => page.classList.toggle('hidden', page.id !== id));
+    $$('#nav [data-page]').forEach(btn => {
+      const active = btn.dataset.page === id;
+      btn.classList.toggle('active', active);
+      if (active) btn.setAttribute('aria-current','page'); else btn.removeAttribute('aria-current');
+    });
+    document.title = (id === 'pricing' ? 'Прайс и тарифы' : id === 'trainer' ? 'Тренажёр кода' : id === 'tools' ? 'Инструменты' : id === 'contacts' ? 'Контакты' : 'CodeTeam') + ' — CodeTeam';
+    if (push && location.hash !== '#' + id) history.pushState({page:id}, '', '#' + id);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (_) {}
+    try {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand('copy');
+      area.remove();
+      return ok;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  window.addEventListener('popstate', () => {
+    const id = (location.hash || '#home').slice(1);
+    go(document.getElementById(id) ? id : 'home', false);
+  });
+  window.addEventListener('hashchange', () => {
+    const id = (location.hash || '#home').slice(1);
+    if (document.getElementById(id)) go(id, false);
+  });
+
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-page]');
+    if (button) {
+      event.preventDefault();
+      go(button.dataset.page);
+    }
+  });
+  $$('[data-go]').forEach(btn => btn.addEventListener('click', () => {
+    const plan = btn.dataset.plan;
+    if (plan && $('#lead-plan')) $('#lead-plan').value = plan;
+    go(btn.dataset.go);
+  }));
+  $$('.expand').forEach(btn => btn.addEventListener('click', () => {
+    const answer = btn.nextElementSibling;
+    if (!answer) return;
+    answer.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!answer.classList.contains('hidden')));
+    btn.textContent = btn.textContent.replace(/[＋−]$/, answer.classList.contains('hidden') ? '＋' : '−');
+  }));
+
+  $('#theme').addEventListener('click', () => {
+    document.body.classList.toggle('light');
+    document.body.style.background = document.body.classList.contains('light') ? '#f2f1f8' : 'radial-gradient(ellipse at 75% 4%,#39227a 0,transparent 30%),radial-gradient(ellipse at 4% 45%,#102b4c 0,transparent 28%),#070812';
+  });
+  $('#profile').addEventListener('click', () => alert('Твой профиль CodeTeam\nНабрано опыта: ' + xp + ' XP'));
+  $$('[data-sample]').forEach(btn => btn.addEventListener('click', () => {
+    $('#code').value = btn.dataset.sample === 'js'
+      ? 'const course = "Сайты";\nconst baseXp = 10;\nconst bonusXp = 5;\nconsole.log("Курс:", course, "| Итого XP:", baseXp + bonusXp);'
+      : 'score = 12\nif score >= 10:\n    print("Уровень пройден! Баллов:", score)\nelse:\n    print("Продолжай тренировку")';
+    $('#console').textContent = 'Пример загружен. Нажми «Запустить», чтобы увидеть результат.';
+  }));
+  $('#run').addEventListener('click', () => {
+    const source = $('#code').value;
+    let output = '';
+    try {
+      if (/^\s*(const|let|var|console\.)/.test(source) || source.includes('console.log')) {
+        const lines = [];
+        const safeConsole = {log:(...args)=>lines.push(args.map(x => String(x)).join(' ')), error:(...args)=>lines.push(args.join(' '))};
+        new Function('console', '"use strict";\n' + source)(safeConsole);
+        output = lines.length ? lines.join('\n') : 'JavaScript выполнен без вывода.';
+      } else {
+        const score = source.match(/score\s*=\s*(\d+)/);
+        const n = score ? Number(score[1]) : null;
+        if (n !== null) output = n >= 10 ? `Уровень пройден! Баллов: ${n}` : 'Продолжай тренировку';
+        else {
+          const print = source.match(/print\((.*)\)/);
+          output = print ? print[1].replace(/^['"]|['"]$/g,'') : 'Python-пример распознан.';
+        }
+      }
+      xp += 2; $('#xp').textContent = xp + ' XP';
+      $('#console').textContent = 'Результат:\n' + output + '\n\n+2 XP за практику!';
+    } catch (err) { $('#console').textContent = 'Ошибка в коде: ' + err.message; }
+  });
+  $('#clear').addEventListener('click', () => $('#console').textContent = 'Консоль очищена.');
+  $$('[data-tool]').forEach(btn => btn.addEventListener('click', () => {
+    selectedTool = btn.dataset.tool;
+    $$('[data-tool]').forEach(x => { x.style.background = x === btn ? '#5f49c9' : '#292052'; x.setAttribute('aria-pressed', String(x === btn)); });
+    $('#tooloutput').textContent = 'Выбран инструмент: ' + selectedTool;
+  }));
+  $('#process').addEventListener('click', () => {
+    const value = $('#toolinput').value;
+    try {
+      if (selectedTool === 'Base64') lastResult = btoa(unescape(encodeURIComponent(value)));
+      else if (selectedTool === 'JSON') lastResult = JSON.stringify(JSON.parse(value), null, 2);
+      else if (selectedTool === 'URL') lastResult = encodeURIComponent(value);
+      else lastResult = (crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return (c==='x'?r:(r&3|8)).toString(16)}));
+      $('#tooloutput').textContent = lastResult;
+    } catch (e) { lastResult = ''; $('#tooloutput').textContent = 'Ошибка: проверь введённые данные.'; }
+  });
+  $('#copyresult').addEventListener('click', async () => {
+    if (!lastResult) return alert('Сначала нажми «Выполнить».');
+    const ok = await copyText(lastResult);
+    alert(ok ? 'Скопировано!' : 'Не удалось скопировать автоматически.');
+  });
+  $$('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
+    const ok = await copyText(snippets[btn.dataset.copy] || '');
+    alert(ok ? 'Код скопирован!' : 'Не удалось скопировать автоматически.');
+  }));
+  $$('[data-download]').forEach(btn => btn.addEventListener('click', () => {
+    const key = btn.dataset.download === 'index.html' ? 'html' : btn.dataset.download === 'style.css' ? 'css' : 'js';
+    const blob = new Blob([snippets[key]], {type:'text/plain;charset=utf-8'});
+    const url = URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download=btn.dataset.download; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }));
+
+  const SHEETS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyPf_KRwaCQYQq_3yP2ESqwzEjzLFhafRYiazI50rRTL5T7WRusv9jiGDN9Zq6bhtOq/exec';
+
+  function getLeadData() {
+    const name = ($('#lead-name')?.value || '').trim();
+    const contact = ($('#lead-contact')?.value || '').trim();
+    const plan = ($('#lead-plan')?.value || '').trim();
+    const comment = ($('#lead-msg')?.value || '').trim();
+    // Формат поля тарифа: «Python — Ученик (2 490 ₽)».
+    const priceMatch = plan.match(/([\d\s]+)\s*₽/);
+    const tariffMatch = plan.match(/(Новичок|Ученик|Профи|Супер\s*Профи)/i);
+    const course = plan.split(/[—–-]/)[0].trim();
+    return {
+      name,
+      phone: contact,
+      course: course || plan || 'Не выбран',
+      tariff: tariffMatch ? tariffMatch[0] : (plan || 'Не выбран'),
+      price: priceMatch ? priceMatch[1].replace(/\s/g, '') + ' ₽' : '',
+      comment
+    };
+  }
+
+  function buildLeadText() {
+    const d = getLeadData();
+    return [
+      'Заявка в CodeTeam',
+      'Имя: ' + d.name,
+      'Контакт: ' + d.phone,
+      'Курс: ' + d.course,
+      'Тариф: ' + d.tariff,
+      'Стоимость: ' + (d.price || 'Не указана'),
+      'Комментарий: ' + (d.comment || '—')
+    ].join('\n');
+  }
+
+  $('#lead').addEventListener('submit', async e => {
+    e.preventDefault();
+    const data = getLeadData();
+    if (!data.name || !data.phone) {
+      $('#formstatus').textContent = 'Укажи имя и контакт для связи.';
+      return;
+    }
+
+    const submitButton = e.currentTarget.querySelector('button[type="submit"]');
+    submitButton.disabled = true;
+    submitButton.textContent = 'Отправляем…';
+    $('#formstatus').textContent = 'Отправляем заявку в таблицу CodeTeam…';
+
+    try {
+      // text/plain avoids a browser CORS preflight; Apps Script reads e.postData.contents as JSON.
+      await fetch(SHEETS_WEB_APP_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(data)
+      });
+      lastLeadText = buildLeadText();
+      $('#formstatus').textContent = 'Заявка отправлена! Спасибо — куратор свяжется с вами по указанному контакту. Если запись не появилась в таблице, проверьте доступ веб-приложения Apps Script.';
+      e.currentTarget.reset();
+    } catch (error) {
+      lastLeadText = buildLeadText();
+      $('#formstatus').textContent = 'Не удалось отправить заявку автоматически. Нажми «Скопировать заявку вручную» и отправь её куратору.';
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = 'Отправить заявку';
+    }
+  });
+
+  $('#copy-lead-manual').addEventListener('click', async () => {
+    const text = buildLeadText();
+    if (!($('#lead-name')?.value || '').trim() || !($('#lead-contact')?.value || '').trim()) {
+      $('#formstatus').textContent = 'Сначала укажи имя и контакт для связи.';
+      return;
+    }
+    const copied = await copyText(text);
+    $('#formstatus').textContent = copied
+      ? 'Текст заявки скопирован — его можно отправить куратору вручную.'
+      : 'Не удалось скопировать автоматически. Выдели и скопируй текст заявки.';
+  });
+
+  hydrateCodeAreas();
+  const initialPage = (location.hash || '#home').slice(1);
+  if (document.getElementById(initialPage)) go(initialPage, false);
+  $$('button').forEach(btn => { if (!btn.getAttribute('type') && btn.closest('form')) btn.type='submit'; else if (!btn.getAttribute('type')) btn.type='button'; });
+})();
+</script></body></html>
